@@ -8,7 +8,7 @@ const SimpleTodo = () => {
   const [editingId, setEditingId] = useState(null);
   const [editText, setEditText] = useState('');
 
-  const API_URL = 'http://localhost:5000/csbs';
+  const API_URL = 'https://todo-server-ec2-7pcd.onrender.com/csbs';
 
   useEffect(() => {
     fetchTodos();
